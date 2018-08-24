@@ -52,7 +52,7 @@ Android Studio is the official integrated development environment (IDE) for Goog
 
 ![Android](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/Documentation/android_studio.png?raw=true)
 
-![Android 2](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/Documentation/android_studio2.png?raw=true)
+![andr](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/Documentation/andr.PNG?raw=true)
 
 ## 8.**BRACKETS IDE**
 It is a tool primarily used for web development. 
