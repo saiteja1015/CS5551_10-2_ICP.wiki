@@ -18,13 +18,12 @@ Create a single page application using bootstrap and angularJS where we have a s
 ## Input Parameters
 We need to provide a single input value:
 FOOD ITEM
-![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/icp_3_2.PNG)
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/icp_3_1.PNG)
 
 ## Output
 When we provide the name of the food item and click on get details, we will get the amount of calories present in the some given weight of that item.
 
-![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/icp_3_1.PNG)
-![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/icp_3_6.PNG)
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/icp_3_2.PNG)
 
 ## Some Examples
 Below are some examples when we ran our application for different food items.
