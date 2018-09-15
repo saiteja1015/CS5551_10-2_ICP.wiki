@@ -27,7 +27,7 @@ To create an android application wherein a user has to login using his credentia
 
 ## SOME QUESTIONS
 ### Difference Between Relative ,Linear, Constrained and Framework:
-* In Linear Layout we have two sub types vertical linear and horizontal linear. In vertical part a objects are position in horizontal way i.e side by side. In horizontal part the objects are positioned in vertical way i.e one below the other.
+* In Linear Layout we have two sub types: vertical linear and horizontal linear. In vertical part a objects are position in horizontal way i.e side by side. In horizontal part the objects are positioned in vertical way i.e one below the other.
 
 * In constrained Layout we give Constrains to the object i.e we specify the distace between objects and the screen frame.
 
@@ -36,10 +36,13 @@ To create an android application wherein a user has to login using his credentia
 * In Framework Layout we have option to position objects one over the other i.e we can make them overlap.
 
 ### Do Android App have Main Method?
-* Android appilaction does not have a main function but to have a main activity . We describe a activity as main activity in the manifest.xml file. With out Specifying the main activity in manifest file the application does not know which activity to launch first.
+* Android appilactions does not have a main function but istead they have a main activity . The main activity is customized in the Main_Activity.xml file.
 
 ### Difference Between implicit and explicit Intends
-* Explicit Intends are used when we know which activity class to run in our own app but where as implicit intent we specify general action which can be handled by another app component also.
+* Explicit Intends are used when we know which activity class to run in our own app but whereas in implicit intent we specify general action which can be handled by another app component also.
 
+## REFERENCES
+* Gooogle
+* CS5551 Tutorial-4
 
 ### My Partner's Wiki Page: https://github.com/saiteja1015/CS5551_10-2_ICP/wiki/ICP-3_DOCUMENTATION
