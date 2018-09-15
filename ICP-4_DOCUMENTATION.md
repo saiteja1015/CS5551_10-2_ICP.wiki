@@ -44,5 +44,7 @@ To create an android application wherein a user has to login using his credentia
 ## REFERENCES
 * Gooogle
 * CS5551 Tutorial-4
+* https://www.tutorialspoint.com/android/index.htm
+* https://alvinalexander.com/android/android-cheat-sheet-main-concepts
 
 ### My Partner's Wiki Page: https://github.com/saiteja1015/CS5551_10-2_ICP/wiki/ICP-3_DOCUMENTATION
