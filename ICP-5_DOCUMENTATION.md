@@ -11,11 +11,26 @@ To create an android application which display's the user's location along with 
 ## Technologies Used:
 * Android Studio
 
+## API KEY
+We use google's api key to extract the location and coordinates.
+
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_5/api%20key.PNG)
+
 ## Output:
 When we open the application, the app will directly show the user's current location.
 
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_5/Screenshot_20180924-092454_MapActivity.jpg)
+
 ## Working Of The Application:
 
+
+## Some Code Snippets:
+
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_5/Screenshot%20(1).png)
+
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_5/Screenshot%20(2).png)
+
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_5/Screenshot%20(3).png)
 
 ## REFERENCES
 * Gooogle
