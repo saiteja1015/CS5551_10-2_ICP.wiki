@@ -11,6 +11,12 @@ To create an android application which display's the user's location along with 
 ## Technologies Used:
 * Android Studio
 
+## Output:
+When we open the application, the app will directly show the user's current location.
+
+## Working Of The Application:
+
+
 ## REFERENCES
 * Gooogle
 * CS5551 Tutorial-5
