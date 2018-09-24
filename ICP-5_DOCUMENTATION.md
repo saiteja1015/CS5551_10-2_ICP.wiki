@@ -22,6 +22,9 @@ When we open the application, the app will directly show the user's current loca
 ![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_5/Screenshot_20180924-092454_MapActivity.jpg)
 
 ## Working Of The Application:
+* We ask the user permission to access the location services in the device. 
+* After the user gives access, we use some inbuilt methods and classes to get the user's location. FusedLocationProviderClient is one among them.
+* After that, we use a callback function which is used when map Fragment is executed. In that we are enabling the location and posting a marker to make it visible.
 
 
 ## Some Code Snippets:
