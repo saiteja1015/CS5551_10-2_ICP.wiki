@@ -27,7 +27,7 @@ When we open the application, the app will directly show the user's current loca
 ![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_5/Screenshot_20180924-092454_MapActivity.jpg)
 
 
-##Some Code Snippets:
+## Some Code Snippets:
 
 ![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_5/Screenshot%20(1).png)
 
