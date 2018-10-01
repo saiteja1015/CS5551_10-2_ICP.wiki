@@ -31,7 +31,7 @@ To create a simple ionic application with which should have a login page and a r
 
 ![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_6/register_1.PNG)
 
-* When we provide correct details and click on register, we will get a dialouge box saying "Account Created Successfully".
+* When we provide correct details and click on register, we will get a dialouge box saying "Registered Successfully".
 
 ![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_6/register_2.PNG)
 
@@ -41,7 +41,7 @@ To create a simple ionic application with which should have a login page and a r
 
 ![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_6/home_page.PNG)
 
-https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_6/register_page.PNG
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_6/register_page.PNG)
 
 ![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_6/home_ts.PNG)
 
