@@ -47,7 +47,12 @@ Here the 'Add Firebase to your web app' code from settings tab is added in the s
 
 * After logging in firebase account we get the camera to capture the images and the images are stored in the real time database ie the secure folder which is shown above.
 
+## Youtube link
+https://www.youtube.com/channel/UCAbNyK0JPUfdpfKMiJ4YVqg
 
+## REFERENCES
+* Gooogle
+* CS5551 Tutorial-6
 
 
 
