@@ -27,7 +27,11 @@ To Create your own firebase account and to enable authentication using email and
 Here the 'Add Firebase to your web app' code from settings tab is added in the script where you create your own apiKey, authDomain, databaseURL, projectId, storageBucket and messagingSenderId from creating the project in firebase.
 
 ## Application
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/image%201.PNG)
 
+* On running the project in ionic giving the command as ionic serve, the above firebase login page opens.
+
+ 
 
 
 
