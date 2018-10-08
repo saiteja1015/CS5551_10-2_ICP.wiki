@@ -34,7 +34,7 @@ Here the 'Add Firebase to your web app' code from settings tab is added in the s
 ![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/app%20icon.jpeg) 
 * Download the ionic devapp from the playstore in your android mobile. The above is the icon image for the app.
 
-
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/i1.jpeg)
 
 
 
