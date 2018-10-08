@@ -39,6 +39,10 @@ Here the 'Add Firebase to your web app' code from settings tab is added in the s
 
 * After opening the app create your own account and the above screenshots displays as follows.
 
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/img%202.PNG)
+
+*After logging into the account in the app, click on the desktop button which is shown in the previous step screenshot where we get the firebase login page. Here we have to give the username and password and first register and then login in into the account. 
+
 
 
 
