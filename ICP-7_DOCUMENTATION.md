@@ -43,6 +43,12 @@ Here the 'Add Firebase to your web app' code from settings tab is added in the s
 
 *After logging into the account in the app, click on the desktop button which is shown in the previous step screenshot where we get the firebase login page. Here we have to give the username and password and first register and then login in into the account. 
 
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/img%203.jpeg)
+
+* After logging in firebase account we get the camera to capture the images and the images are stored in the real time database ie the secure folder which is shown above.
+
+
+
 
 
 
