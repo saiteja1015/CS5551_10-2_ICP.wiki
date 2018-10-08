@@ -6,9 +6,14 @@
 ## Aim Of The Tutorial:
 To Create your own firebase account and to enable authentication using email and password. Save image to the your respective account such that when you login again it should display the previously stored images.
 
-## Technologies Used:
-IONIC
-Brackets
+## Technoloies Used:
+* IONIC
+* Brackets
+* Ionic Devapp
+
+## code snippets
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/code%201.PNG)
+
 
 
 
