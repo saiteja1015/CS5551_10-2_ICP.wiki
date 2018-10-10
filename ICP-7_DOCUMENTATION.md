@@ -4,7 +4,7 @@
 ### PARTNER'S CLASS ID: 51
 
 ## Aim Of The Tutorial:
-To Create your own firebase account and to enable authentication using email and password. Save image to the your respective account such that when you login again it should display the previously stored images.
+To Create your own firebase account and to enable authentication using email and password. After that the user should be able to save images to the account such that when you login again it should display the previously stored images.
 
 ## Technoloies Used:
 * IONIC
