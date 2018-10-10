@@ -18,11 +18,8 @@ To Create your own firebase account and to enable authentication using email and
 * In the general tab go to 'Add Firebase to your web app' and copy the code in it and paste it into your respective original index.html code.
 * Now go to authentication tab and enable the email/password setting.
 * Go to the database tab and create a real time database and change the rules to true for read and write for the storage of the images.
-8 Therefore, run your project.
+* Therefore, run your project.
 
-
-
-Here the 'Add Firebase to your web app' code from settings tab is added in the script where you create your own apiKey, authDomain, databaseURL, projectId, storageBucket and messagingSenderId from creating the project in firebase.
 
 ## Application
 ![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_7/image%201.PNG)
@@ -47,6 +44,9 @@ Here the 'Add Firebase to your web app' code from settings tab is added in the s
 
 ## code snippets
 ![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_7/code%201.PNG)
+
+Here the 'Add Firebase to your web app' code from settings tab is added in the script where you create your own apiKey, authDomain, databaseURL, projectId, storageBucket and messagingSenderId from creating the project in firebase.
+
 ![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_7/code%202.PNG)
 
 
