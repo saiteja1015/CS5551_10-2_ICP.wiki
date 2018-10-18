@@ -15,4 +15,10 @@ Create an application using client-server model from MEAN stack framework and
 
 ## code snippets
 
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_8/icp_8%20code%201.PNG)
+
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_8/icp_8%20code%202.PNG)
+
+![](https://github.com/saiteja1015/CS5551_10-2_ICP/blob/master/ICP_8/icp_8%20code%203.PNG)
+
 
